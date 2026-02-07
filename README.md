@@ -1,1 +1,1 @@
-# pyhton-practice
+# python-practice
